@@ -1,0 +1,139 @@
+/* Background container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+/* Login card */
+.card {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Input fields */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input:focus {
+  border-color: #667eea;
+}
+
+/* Button */
+.button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+/* Text */
+.registerText {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ---------------- */
+/* 📱 Mobile (max 480px) */
+/* ---------------- */
+
+@media (max-width: 480px) {
+
+.card {
+  width: 100%;
+  padding: 25px;
+}
+
+.title {
+  font-size: 22px;
+}
+
+.input {
+  padding: 10px;
+}
+
+.button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+}
+
+/* ---------------- */
+/* 📱 Tablet (481px - 768px) */
+/* ---------------- */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+.card {
+  width: 80%;
+  padding: 35px;
+}
+
+.title {
+  font-size: 24px;
+}
+
+}
+
+/* ---------------- */
+/* 💻 Laptop (769px - 1200px) */
+/* ---------------- */
+
+@media (min-width: 769px) and (max-width: 1200px) {
+
+.card {
+  width: 360px;
+}
+
+}
+
+/* ---------------- */
+/* 🖥 Desktop (1200px+) */
+/* ---------------- */
+
+@media (min-width: 1200px) {
+
+.card {
+  width: 400px;
+}
+
+}
